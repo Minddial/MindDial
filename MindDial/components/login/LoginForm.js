@@ -9,6 +9,7 @@ export default function LoginForm({
   setPassword,
   autoLogin,
   setAutoLogin,
+  disabled = false,
 }) {
   return (
     <View style={{ gap: 12 }}>
@@ -17,6 +18,7 @@ export default function LoginForm({
         onChangeText={setId}
         placeholder="아이디 입력"
         autoComplete="username"
+        editable={!disabled}
       />
       <Field
         value={password}
@@ -24,11 +26,13 @@ export default function LoginForm({
         placeholder="비밀번호 입력"
         secure
         autoComplete="current-password"
+        editable={!disabled}
       />
       <Pressable
         accessibilityRole="checkbox"
         accessibilityState={{ checked: autoLogin }}
         accessibilityLabel="자동 로그인"
+        disabled={disabled}
         onPress={() => setAutoLogin(!autoLogin)}
         style={{
           flexDirection: "row",

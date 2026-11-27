@@ -1,7 +1,7 @@
 import React from "react";
 import { View } from "react-native";
 import { Field, Txt, Button } from "../ui/Primitives";
-export const validId = (id) => /^[a-z][a-z0-9]{3,11}$/.test(id);
+export const validId = (id) => /^[a-z0-9]{4,12}$/.test(id);
 export default function IdField({
   value,
   onChangeText,
@@ -9,6 +9,7 @@ export default function IdField({
   isChecked,
   isAvailable,
   loading,
+  disabled = false,
 }) {
   const status = isChecked
     ? isAvailable
@@ -24,12 +25,13 @@ export default function IdField({
           value={value}
           onChangeText={onChangeText}
           maxLength={12}
+          editable={!disabled}
           style={{ flex: 1 }}
           error={isChecked && !isAvailable}
         />
         <Button
           title="중복확인"
-          disabled={!validId(value) || loading}
+          disabled={!validId(value) || loading || disabled}
           loading={loading}
           onPress={onCheckDuplicate}
           style={{ width: 130, minHeight: 55 }}

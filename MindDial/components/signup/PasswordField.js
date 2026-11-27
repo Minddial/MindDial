@@ -10,6 +10,7 @@ export default function PasswordField({
   confirm,
   onChangePassword,
   onChangeConfirm,
+  disabled = false,
 }) {
   const mismatch = confirm.length > 0 && confirm !== password;
   const match =
@@ -24,6 +25,7 @@ export default function PasswordField({
           value={password}
           onChangeText={onChangePassword}
           maxLength={20}
+          editable={!disabled}
         />
         <Field
           secure
@@ -31,6 +33,7 @@ export default function PasswordField({
           value={confirm}
           onChangeText={onChangeConfirm}
           maxLength={20}
+          editable={!disabled}
           error={mismatch}
         />
       </View>
