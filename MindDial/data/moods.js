@@ -1,0 +1,73 @@
+export const moods = [
+  {
+    id: "expectation",
+    label: "기대",
+    adjective: "기대되는",
+    positive: true,
+    color: "#FFF3A3",
+    gradient: ["#FFF3A3", "#FFEBC9", "#FFFFFF"],
+    description: "내일이 기다려지는 하루였어요",
+    prompt: "다가올 즐거움을 기다리는 설렘을 남겨주세요",
+  },
+  {
+    id: "joy",
+    label: "기쁨",
+    adjective: "기쁜",
+    positive: true,
+    color: "#FFE2B9",
+    gradient: ["#FFE2B9", "#FFF0DB", "#FFFFFF"],
+    description: "작은 일에도 웃음이 나는 하루였어요",
+    prompt: "오늘의 기쁨을 오래 기억할 수 있도록 남겨주세요",
+  },
+  {
+    id: "calm",
+    label: "평온",
+    adjective: "평온한",
+    positive: true,
+    color: "#E2EFD1",
+    gradient: ["#E2EFD1", "#FFFADE", "#FFFFFF"],
+    description: "마음이 편안하고 잔잔한 하루였어요",
+    prompt: "소소하고 편안했던 순간을 남겨주세요",
+  },
+  {
+    id: "sad",
+    label: "슬픔",
+    adjective: "슬픈",
+    positive: false,
+    color: "#C9DFFF",
+    gradient: ["#C9DFFF", "#C7E4F7", "#FFFFFF"],
+    description: "마음에 비가 내리는 하루였어요",
+    prompt: "마음속에 남은 이야기를 편하게 적어주세요",
+  },
+  {
+    id: "anxiety",
+    label: "불안",
+    adjective: "불안한",
+    positive: false,
+    color: "#DDD8FF",
+    gradient: ["#DDD8FF", "#E5E2FF", "#FFFFFF"],
+    description: "마음이 복잡하고 걱정이 많은 하루였어요",
+    prompt: "지금 마음을 무겁게 하는 생각을 적어주세요",
+  },
+  {
+    id: "anger",
+    label: "분노",
+    adjective: "화난",
+    positive: false,
+    color: "#FFDCD4",
+    gradient: ["#FFDCD4", "#FFEBD5", "#FFFFFF"],
+    description: "마음이 뜨겁게 달아오르는 하루였어요",
+    prompt: "괜찮아요. 여기서는 솔직한 마음을 남겨주세요",
+  },
+];
+export const getMood = (id) => moods.find((mood) => mood.id === id) || moods[0];
+export const samplePrompts = [
+  { mood: "expectation", text: "맛있는거 먹으니 힘이 났어" },
+  { mood: "joy", text: "노래를 들으면 좋더라" },
+  { mood: "calm", text: "딸기 케이크가 맛있었어" },
+];
+export const fortuneMessages = [
+  "완벽하지 않은 날도 당신의 거름이 될 수 있습니다.",
+  "당신은 충분히 잘해내고 있습니다. 걱정하지 마세요.",
+  "언제나 당신 편이에요",
+];

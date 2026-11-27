@@ -1,0 +1,244 @@
+{
+  "fileKey": "clXvQimlGBSJpwsdk13YaK",
+  "capturedFrames": [
+    {
+      "node": "login",
+      "assets": {
+        "imgKakao": "ad44271a-9bc9-4802-9a02-f5c3bdb0fdb2.svg",
+        "imgStateCheckDisable": "5d79def8-8176-4d99-90d3-c7e8e2f3da49.svg",
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgLogo": "e6923c59-7e35-4bd4-9afe-7a91316b3379.svg",
+        "imgEye": "86206a69-3e23-416c-ac30-e76d2062c3f0.svg"
+      }
+    },
+    {
+      "node": "267:17565",
+      "assets": {
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgImage388073554": "6273d159-14a7-425b-83dd-e212e475b8b5.png",
+        "imgImage388073551": "603e8c69-c46f-4b3f-a8a2-7bd4dd60b7bd.png",
+        "imgImage388073555": "2528000b-7f06-4edf-acb5-6696bb82f672.png",
+        "imgLogo": "562f06d1-f4a1-49a0-86c2-619615400763.svg",
+        "imgTicket": "0663f33a-dda7-4e63-af58-9867e021fabf.svg",
+        "imgBell": "86cc4058-b524-4f12-b942-d3cacedae985.svg",
+        "imgChevronS": "fa5aa36b-ed74-4607-92ae-817d628b13e2.svg",
+        "imgHome04": "9b3d857f-fe9d-4b5d-8091-3b6264c62c61.svg",
+        "imgStar": "df362285-1edb-43f0-91e4-d1b7e4c2f6b5.svg",
+        "imgBox": "a2b96aa2-3d80-42ac-aa43-ad2a55e9d20d.svg",
+        "imgUserProfile03": "d7c7350c-db9c-4577-a9ac-35bdc5f1efd0.svg"
+      }
+    },
+    {
+      "node": "267:18070",
+      "assets": {
+        "imgImage388073554": "6273d159-14a7-425b-83dd-e212e475b8b5.png",
+        "imgImage388073560": "6d0a77c9-a54d-4730-a717-574d3e9013e3.png",
+        "imgImage388073545": "64534ae8-1303-4162-94e5-692c202b845d.png",
+        "imgImage388073555": "2528000b-7f06-4edf-acb5-6696bb82f672.png",
+        "imgImage388073551": "603e8c69-c46f-4b3f-a8a2-7bd4dd60b7bd.png",
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgEllipse3813": "0cbac8e0-ba44-409e-b8fc-d79edbc1dac7.svg",
+        "imgEllipse3815": "76980d79-6129-4a55-9a9b-cc933770f9a1.svg",
+        "imgEllipse3812": "e8d6c4fe-21ca-4537-941c-96f6ff6b6893.svg",
+        "imgEllipse3814": "78cf2be3-7183-4eb6-b838-3a506302774f.svg",
+        "imgEllipse3824": "29322206-da83-4b89-9816-6c0534013d45.svg"
+      }
+    },
+    {
+      "node": "267:17604",
+      "assets": {
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgImage388073560": "6d0a77c9-a54d-4730-a717-574d3e9013e3.png",
+        "imgImage388073617": "c2a635f9-c719-48c3-a507-12e915c67f85.png",
+        "imgImage388073614": "9c735b4c-d755-4ffb-9f60-9588fe6813fb.png",
+        "imgImage388073554": "6273d159-14a7-425b-83dd-e212e475b8b5.png",
+        "imgImage388073551": "603e8c69-c46f-4b3f-a8a2-7bd4dd60b7bd.png",
+        "imgImage388073555": "2528000b-7f06-4edf-acb5-6696bb82f672.png",
+        "imgLogo": "61fd1083-611d-4199-ac77-b5972f53eedb.svg",
+        "imgTicket": "0663f33a-dda7-4e63-af58-9867e021fabf.svg",
+        "imgBell": "86cc4058-b524-4f12-b942-d3cacedae985.svg",
+        "imgInformationCircleContained": "30bb0b0d-f0ea-4668-b5af-d7c9e7abd383.svg",
+        "imgChevronS": "fa5aa36b-ed74-4607-92ae-817d628b13e2.svg",
+        "imgHome04": "9b3d857f-fe9d-4b5d-8091-3b6264c62c61.svg",
+        "imgStar": "df362285-1edb-43f0-91e4-d1b7e4c2f6b5.svg",
+        "imgBox": "a2b96aa2-3d80-42ac-aa43-ad2a55e9d20d.svg",
+        "imgUserProfile03": "d7c7350c-db9c-4577-a9ac-35bdc5f1efd0.svg"
+      }
+    },
+    {
+      "node": "267:17330",
+      "assets": {
+        "imgPaper": "b101b25f-9a95-43c4-904a-2d686444ef03.svg",
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgImage388073554": "6273d159-14a7-425b-83dd-e212e475b8b5.png",
+        "imgBack": "cc7af0a8-da81-4f7a-be0b-4b37de429c8b.svg"
+      }
+    },
+    {
+      "node": "315:2702",
+      "assets": {
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgBack": "cc7af0a8-da81-4f7a-be0b-4b37de429c8b.svg",
+        "imgEye": "86206a69-3e23-416c-ac30-e76d2062c3f0.svg"
+      }
+    },
+    {
+      "node": "267:17432",
+      "assets": {
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgTicket": "0663f33a-dda7-4e63-af58-9867e021fabf.svg",
+        "imgHome04": "af92b2c9-70c6-42c6-9b00-bdf9d5c85e64.svg",
+        "imgStar": "4138e487-bd8a-463b-8cba-92231745eeb3.svg",
+        "imgBox": "a2b96aa2-3d80-42ac-aa43-ad2a55e9d20d.svg",
+        "imgUserProfile03": "d7c7350c-db9c-4577-a9ac-35bdc5f1efd0.svg"
+      }
+    },
+    {
+      "node": "267:17891",
+      "assets": {
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgImage388073554": "2528000b-7f06-4edf-acb5-6696bb82f672.png",
+        "imgImage388073551": "603e8c69-c46f-4b3f-a8a2-7bd4dd60b7bd.png",
+        "imgTicket": "0663f33a-dda7-4e63-af58-9867e021fabf.svg",
+        "imgHome04": "af92b2c9-70c6-42c6-9b00-bdf9d5c85e64.svg",
+        "imgStar": "df362285-1edb-43f0-91e4-d1b7e4c2f6b5.svg",
+        "imgBox": "8fadd74d-8f4b-4f5b-a099-5a63a2d3e0ad.svg",
+        "imgUserProfile03": "d7c7350c-db9c-4577-a9ac-35bdc5f1efd0.svg"
+      }
+    },
+    {
+      "node": "267:17905",
+      "assets": {
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgTicket": "0663f33a-dda7-4e63-af58-9867e021fabf.svg",
+        "imgHome04": "af92b2c9-70c6-42c6-9b00-bdf9d5c85e64.svg",
+        "imgStar": "df362285-1edb-43f0-91e4-d1b7e4c2f6b5.svg",
+        "imgBox": "a2b96aa2-3d80-42ac-aa43-ad2a55e9d20d.svg",
+        "imgUserProfile03": "e6794098-1ba1-4b38-a192-42b417fe4c99.svg"
+      }
+    },
+    {
+      "node": "267:17770",
+      "assets": {
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgImage388073554": "6273d159-14a7-425b-83dd-e212e475b8b5.png",
+        "imgImage388073551": "603e8c69-c46f-4b3f-a8a2-7bd4dd60b7bd.png",
+        "imgImage388073555": "2528000b-7f06-4edf-acb5-6696bb82f672.png",
+        "imgTicket": "0663f33a-dda7-4e63-af58-9867e021fabf.svg",
+        "imgMenu05": "3f8834eb-6c04-485d-8b90-4c2844fdc927.svg",
+        "imgChevronS": "fa5aa36b-ed74-4607-92ae-817d628b13e2.svg",
+        "imgHome04": "af92b2c9-70c6-42c6-9b00-bdf9d5c85e64.svg",
+        "imgStar": "df362285-1edb-43f0-91e4-d1b7e4c2f6b5.svg",
+        "imgBox": "8fadd74d-8f4b-4f5b-a099-5a63a2d3e0ad.svg",
+        "imgUserProfile03": "d7c7350c-db9c-4577-a9ac-35bdc5f1efd0.svg"
+      }
+    },
+    {
+      "node": "267:17848",
+      "assets": {
+        "imgImage388073554": "6273d159-14a7-425b-83dd-e212e475b8b5.png",
+        "imgGroup1437255395": "13f19000-b1ed-4f02-94f3-b707d855a96c.svg",
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgImage388073551": "603e8c69-c46f-4b3f-a8a2-7bd4dd60b7bd.png",
+        "imgImage388073555": "2528000b-7f06-4edf-acb5-6696bb82f672.png",
+        "imgImage388073560": "6d0a77c9-a54d-4730-a717-574d3e9013e3.png",
+        "imgBack": "cc7af0a8-da81-4f7a-be0b-4b37de429c8b.svg",
+        "imgTicket": "0663f33a-dda7-4e63-af58-9867e021fabf.svg"
+      }
+    },
+    {
+      "node": "267:17814",
+      "assets": {
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgBack": "cc7af0a8-da81-4f7a-be0b-4b37de429c8b.svg",
+        "imgTicket": "0663f33a-dda7-4e63-af58-9867e021fabf.svg"
+      }
+    },
+    {
+      "node": "267:17356",
+      "assets": {
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgImage388073554": "6273d159-14a7-425b-83dd-e212e475b8b5.png",
+        "imgBack": "cc7af0a8-da81-4f7a-be0b-4b37de429c8b.svg",
+        "imgPaper": "4ede396a-bef6-4ab4-af98-97923d5e925d.svg"
+      }
+    },
+    {
+      "node": "293:13227",
+      "assets": {
+        "imgStateDefault": "37cd835c-14ac-4a71-b89c-a22afb3d54c5.svg",
+        "imgTypeOpenGachaCalmness": "9c735b4c-d755-4ffb-9f60-9588fe6813fb.png",
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgBack": "cc7af0a8-da81-4f7a-be0b-4b37de429c8b.svg",
+        "imgPin": "85200535-fad8-4e72-99a6-d87636e5e9ac.svg"
+      }
+    },
+    {
+      "node": "293:13579",
+      "assets": {
+        "imgStateDefault": "37cd835c-14ac-4a71-b89c-a22afb3d54c5.svg",
+        "imgTypeOpenGachaCalmness": "9c735b4c-d755-4ffb-9f60-9588fe6813fb.png",
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgBack": "cc7af0a8-da81-4f7a-be0b-4b37de429c8b.svg",
+        "imgPin": "85200535-fad8-4e72-99a6-d87636e5e9ac.svg"
+      }
+    },
+    {
+      "node": "293:13716",
+      "assets": {
+        "imgStateDefault": "37cd835c-14ac-4a71-b89c-a22afb3d54c5.svg",
+        "imgTypeOpenGachaCalmness": "9c735b4c-d755-4ffb-9f60-9588fe6813fb.png",
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgBack": "cc7af0a8-da81-4f7a-be0b-4b37de429c8b.svg",
+        "imgPin": "85200535-fad8-4e72-99a6-d87636e5e9ac.svg"
+      }
+    },
+    {
+      "node": "308:13400",
+      "assets": {
+        "imgHome04": "9b3d857f-fe9d-4b5d-8091-3b6264c62c61.svg",
+        "imgStar": "df362285-1edb-43f0-91e4-d1b7e4c2f6b5.svg",
+        "imgBox": "a2b96aa2-3d80-42ac-aa43-ad2a55e9d20d.svg",
+        "imgUserProfile03": "d7c7350c-db9c-4577-a9ac-35bdc5f1efd0.svg",
+        "imgCap": "b6ddd9e7-848d-41f0-b257-73163405501c.svg",
+        "imgWifi": "eab88713-e4b1-4366-8793-dfb4e29d903b.svg",
+        "imgCellularConnection": "b7929d17-68d4-4b7f-961d-dadde52e6bc2.svg",
+        "imgPencil": "06beec15-69da-4819-b8da-fffcac71c1fe.svg",
+        "imgMenu05": "3f8834eb-6c04-485d-8b90-4c2844fdc927.svg"
+      }
+    }
+  ],
+  "notes": "Original asset files are unchanged. Figma screenshots were used only as references, not as app screens."
+}
